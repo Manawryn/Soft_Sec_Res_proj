@@ -1,0 +1,16 @@
+id,image,group,paper,registry,hub_amd64_digest,notes
+python-3.7.6,python:3.7.6-stretch,paper,P1,Docker Hub (official),sha256:580c08ebc40106fa17cc797788590f14bf86a6aa472778b550264c2c9831f509,PAPER 1 (Boles et al.): largest Trivy/Grype gap in their corpus (Trivy 3208 vs Grype 5724). Language runtime; Debian 9 (EOL); tag frozen since 2020-02-26
+ruby-3.4.1,ruby:3.4.1,paper,P2,Docker Hub (official),sha256:24d87689bd5c1821388b9fa2fcfd743938f1baa5c4ceffcd34bdc9633113fe38,PAPER 2: application-runtime layer; P2 credits most of its minimisation effect to Ruby. Debian 12; tag frozen since 2025-02-05
+redis-8.8.0,redis:8.8.0,paper,P2,Docker Hub (official),sha256:5d2c689b4b55fc3fab4b0cc8aaa950f85b508c76c1e0f35a90d8f411d55a8b2b,PAPER 2: data-storage layer (in-memory DB). Debian 13; tag rebuilt 2026-07-16 i.e. after P2's 14 Jun 2026 retrieval so bytes may differ from P2's
+haproxy-3.0.2,haproxy:3.0.2,paper,P2,Docker Hub (official),sha256:8527d107c1922d38ed59a211d26923d1f14ca758a4e9d29e56585c9cc2aecc87,PAPER 2: communication/proxy layer (load balancer). Debian 12; tag frozen since 2024-07-03
+nginx-1.31.10,nginx:1.31.10,dockerhub,,Docker Hub (official),,Web server / reverse proxy; one of the most-pulled images; Debian 13
+postgres-19.0,postgres:19.0,dockerhub,,Docker Hub (official),,Relational DB; Debian 13 + Go helper binary (gosu)
+mysql-9.7.4,mysql:9.7.4,dockerhub,,Docker Hub (official),,Relational DB (LTS line); Oracle Linux 9 - RPM ecosystem unlike the Debian/Ubuntu images
+mongo-9.0.8,mongo:9.0.8,dockerhub,,Docker Hub (official),,Document DB; Ubuntu 26.04 (resolute)
+rabbitmq-4.4.1,rabbitmq:4.4.1,dockerhub,,Docker Hub (official),,Message broker; Ubuntu + Erlang/OTP
+tomcat-11.0.29,tomcat:11.0.29,dockerhub,,Docker Hub (official),,Java app server; Ubuntu 26.04 + JDK 25 (Temurin) + JARs (Maven ecosystem)
+wordpress-7.1.5,wordpress:7.1.5,dockerhub,,Docker Hub (official),,CMS web app; Debian + Apache + PHP 8.3 (PHP/Composer ecosystem)
+node-26.13.1,node:26.13.1,dockerhub,,Docker Hub (official),,JavaScript runtime (LTS); Debian 13 + npm ecosystem
+grafana-13.3.2,grafana/grafana:13.3.2,dockerhub,,Docker Hub (verified publisher: Grafana Labs),sha256:1b8b4d34bde1e7c95dd639523a0dab6481f4d4e4b9727022c66f28cf3c708060,Monitoring dashboard; Alpine + Go binary + JS frontend
+keycloak-26.8.2,quay.io/keycloak/keycloak:26.8.2,other-registry,,Quay.io (vendor: Keycloak/Red Hat),,Identity/auth server; Red Hat UBI 9 + Java/Quarkus JARs; release tagged 2026-11-05
+aspnet-10.0.15,mcr.microsoft.com/dotnet/aspnet:10.0.15,other-registry,,Microsoft Container Registry (vendor),,.NET 10 LTS web runtime (P2 also scanned .NET from MCR); Debian 13 + NuGet ecosystem
